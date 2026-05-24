@@ -1,0 +1,60 @@
+body
+{
+    background-image: url("BackroundImg.png");
+    background-size:cover;
+}
+
+.div1
+{
+   
+    display: flex;
+
+}
+
+.box
+{
+    width: auto;
+    background-color: white;
+    padding: 10px 10px;
+    margin: 20px 20px;
+ 
+}
+
+.MenuBar
+{
+    list-style: none;
+    margin: 0;
+    background-color: white;
+    text-align: center;
+    font-size: 30px;
+}
+
+
+a
+{
+     background-color: white;
+    padding: 10px 50px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    align-content: center;
+    color:black;
+    font-size: 30px;
+     
+}
+
+.p
+{
+    font-size:23px;
+}
+
+.h2
+{
+    font-size:30px;
+}
+
+.top1
+{
+    display: flex;
+    column-gap:50px;
+}

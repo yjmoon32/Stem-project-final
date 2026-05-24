@@ -1,0 +1,72 @@
+body
+{
+    background-image: url("BackroundImg.png");
+    background-size:cover;
+}
+
+.MenuBar
+{
+    list-style: none;
+    margin: 0;
+
+    
+    display: flex;3
+    background-color: white;
+    text-align: center;
+    font-size: 30px;
+}
+li
+{
+    
+     background-color: white;
+}
+.MenuBar li
+{
+      display: block;
+}
+
+.Results
+{
+    background-color: lightpink;
+    font-weight: bold;
+}
+
+.MenuBar li a
+{
+    margin: 10px 50px;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+ color:black;
+     
+}
+
+
+.MenuBar li:hover
+{
+    background-color: lightpink;
+}
+
+
+
+.Light p
+{
+    text-align: center;
+    font-size:23px;
+}
+
+.result
+{
+    display: flex;
+    margin-top: 50px;
+}
+
+.Light 
+{
+    margin: 10px 10px;
+}
+
+.p
+{
+    font-size: 23px;
+}
